@@ -1,8 +1,14 @@
-# Python_Diwali_Sales_Analysis
-Python EDA project - Analyze Diwali sales data to improve customer experience and sales
+## Project Description
+Analyzed sales data during the Diwali festival to understand buyer behavior and sales trends.
+
+## Exploratory Data Analysis (EDA)
+- Performed data cleaning and manipulation
+- Explored trends using pandas, matplotlib, and seaborn
+- Identified most active buyer demographics (age, gender, location)
+- Analyzed top-selling product categories
 
 ## Project Learnings
-- Performed data cleaning and manipulation
-- Performed exploratory data analysis (EDA) using pandas, matplotlib and seaborn libraries
-- Improved customer experience by identifying potential customers across different states, occupation, gender and age groups
-- Improved sales by identifying most selling product categories and products, which can help to plan inventory and hence meet the demands
+- Most buyers are females, aged 26–35
+- High sales in states: Uttar Pradesh, Maharashtra, Karnataka
+- Key product categories: Food, Clothing, Electronics
+- Insights can help improve customer targeting and inventory planning
